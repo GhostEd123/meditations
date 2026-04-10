@@ -16,6 +16,23 @@ export const Colors = {
     icon: '#687076',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
+    primary: '#8E97FD',      // Main purple
+    secondary: '#FFC97E',    // Yellow/Orange from illustrations
+    darkText: '#3F414E',     // Headers, main text
+    lightText: '#A1A4B2',    // Subtitles, placeholders
+    inputBackground: '#F2F3F7',
+    googleBlue: '#7583CA',   // 'CONTINUE WITH FACEBOOK' color in the design looks purplish
+    facebookBlue: '#7583CA', // Facebook colored button
+    googleOutline: '#EBEAEC',// Outline for google button
+    bgLight: '#FAF8F5',      // Light cream background for auth
+    topicCard1: '#8E97FD',
+    topicCard2: '#FFC97E',
+    topicCard3: '#FA6E5A',
+    topicCard4: '#FEB18F',
+    topicCard5: '#FFCF86',
+    topicCard6: '#6CB28E',
+    topicCard7: '#3F414E',
+    topicCard8: '#D9A5B5',
   },
   dark: {
     text: '#ECEDEE',
@@ -24,6 +41,23 @@ export const Colors = {
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    primary: '#8E97FD',
+    secondary: '#FFC97E',
+    darkText: '#F6F1FB',     // Inverted for dark mode
+    lightText: '#E6E7ED',
+    inputBackground: '#333333',
+    googleBlue: '#7583CA',
+    facebookBlue: '#7583CA',
+    googleOutline: '#333333',
+    bgLight: '#1A1A1A',
+    topicCard1: '#8E97FD',
+    topicCard2: '#FFC97E',
+    topicCard3: '#FA6E5A',
+    topicCard4: '#FEB18F',
+    topicCard5: '#FFCF86',
+    topicCard6: '#6CB28E',
+    topicCard7: '#3F414E',
+    topicCard8: '#D9A5B5',
   },
 };
 

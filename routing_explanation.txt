@@ -1,0 +1,47 @@
+# Application Structure and File-Based Routing Explanation
+
+## How Expo Router Works Here
+In an Expo Router application, the file system dictates the application's navigation flows. The `app/` directory serves as the root index for your routes. Every `.js`, `.jsx`, `.ts`, or `.tsx` file inside this directory becomes a route that directly maps to its file name.
+
+### Layout File (`_layout.tsx`)
+The `app/_layout.tsx` file defines the root structural layout of the application. It typically encapsulates the screens inside a React Navigation `<Stack>` or `<Tabs>` component. 
+In our application, we configured the `<Stack>` to hide headers (`headerShown: false`) for all custom paths we added, meaning our handcrafted UI takes up the full screen real estate without default navigation bars getting in the way.
+
+---
+
+## Files Created/Modified
+
+### 1. The Screens (app/)
+*   `app/index.tsx`
+    *   **Route:** `/` 
+    *   **Purpose:** The entry point when the app opens. Serves as the landing screen ("We are what we do") showing the main sign-up button and a sign-in link.
+*   `app/sign-in.tsx`
+    *   **Route:** `/sign-in`
+    *   **Purpose:** The login form containing email/password fields and social auth buttons.
+*   `app/sign-up.tsx`
+    *   **Route:** `/sign-up`
+    *   **Purpose:** The user registration page featuring username, email, password inputs, and a privacy policy checkbox.
+*   `app/welcome.tsx`
+    *   **Route:** `/welcome`
+    *   **Purpose:** The welcome gateway seen immediately after signing up or signing in ("Hi Afsar, Welcome...").
+*   `app/choose-topic.tsx`
+    *   **Route:** `/choose-topic`
+    *   **Purpose:** The masonry-style topic selection grid where users indicate their meditation interests.
+*   `app/reminders.tsx`
+    *   **Route:** `/reminders`
+    *   **Purpose:** The scheduling view allowing users to select times and days to consistently meditate.
+
+### 2. The Components (components/)
+*   `components/PrimaryButton.tsx`
+    *   **Purpose:** A reusable button supporting primary, secondary, and outline visual variants based on the design mockup.
+*   `components/SocialLoginButton.tsx`
+    *   **Purpose:** A specialized button component handling the look and layout of Google and Facebook sign-up/in actions.
+*   `components/InputField.tsx`
+    *   **Purpose:** A consistent text input wrapper that supports trailing icons (e.g., password eye toggle, checkicons for valid states).
+
+### 3. Settings & Theming (constants/)
+*   `constants/theme.ts`
+    *   **Purpose:** We extended the predefined color constants with "primary" (purple), "darkText", "lightText", and unique background tones required across the various screens. Using consistent constants makes it easier to enforce branding.
+
+## Routing Between Screens
+To transition from one screen to another inside components, we import the `router` from `expo-router` using hooks or direct method calls. For example, pressing "LOG IN" executes `router.push('/sign-in')`, matching the system route to the `app/sign-in.tsx` file path.
